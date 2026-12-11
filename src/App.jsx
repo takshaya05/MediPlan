@@ -11,21 +11,17 @@ import Dashboard from "./pages/Dashboard";
 function App() {
   return (
     <BrowserRouter>
-      <div
-        className="min-h-screen bg-cover bg-center bg-fixed"
-        style={{
-          backgroundImage:
-            "linear-gradient(rgba(10, 25, 40, 0.76), rgba(15, 42, 48, 0.82)), url('/Bgd.png')",
-        }}
-      >
+      <div className="app-background">
         <Header />
 
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route path="/services" element={<Services />} />
-          <Route path="/dashboard" element={<Dashboard />} />
-        </Routes>
+        <main className="app-content">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/about" element={<About />} />
+            <Route path="/services" element={<Services />} />
+            <Route path="/dashboard" element={<Dashboard />} />
+          </Routes>
+        </main>
 
         <Footer />
       </div>

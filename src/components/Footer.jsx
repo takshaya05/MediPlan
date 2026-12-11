@@ -2,7 +2,7 @@ import { Mail, Phone } from "lucide-react";
 
 function Footer() {
   return (
-    <footer className="mx-auto my-3 w-[calc(100%-20px)] max-w-6xl rounded-2xl border border-slate-700/70 bg-[#16283a]/90 shadow-2xl shadow-slate-950/30 backdrop-blur-2xl md:my-4 md:w-[calc(100%-32px)]">
+    <footer className="mx-auto my-3 w-[calc(100%-20px)] max-w-6xl rounded-2xl border border-slate-700/70 bg-surface/90 shadow-2xl shadow-slate-950/30 backdrop-blur-2xl md:my-4 md:w-[calc(100%-32px)]">
       <div className="flex min-h-16 items-center justify-between gap-5 px-4 sm:px-5">
         <div className="flex flex-col gap-0.5">
           <span className="text-sm font-bold tracking-[1.8px] text-slate-100 sm:text-base">

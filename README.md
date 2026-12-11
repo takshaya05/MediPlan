@@ -2,18 +2,18 @@
 
 ## Tagline
 
-Intelligent Hospital Floor Planning System
+Intelligent Hospital Planning
 
 ## Overview
 
-MediPlan is an AI-powered hospital floor planning platform that generates optimized hospital layouts based on infrastructure requirements, with smart space planning, visualization, analytics, and AI-based recommendations.
+MediPlan is an AI-powered hospital planning platform that generates optimized hospital floor layouts based on infrastructure requirements. It helps organize departments, manage space utilization, visualize floor plans, and provide intelligent recommendations for efficient hospital planning.
 
 ## Features
 
 - **Hospital Layout Generation:** Generate optimized hospital floor plans based on infrastructure requirements.
 - **AI Floor Plan Visualization:** Create and visualize AI-generated hospital layouts.
 - **Smart Space Planning:** Organize departments, rooms, and functional spaces efficiently.
-- **Planning Analytics:** Analyze space utilization, department allocation, and planning performance.
+- **Planning Analytics:** Analyze space utilization and department allocation.
 - **AI Recommendations & Export:** Get intelligent layout suggestions and save or export generated floor plans.
 
 ## Tech Stack
@@ -22,7 +22,7 @@ MediPlan is an AI-powered hospital floor planning platform that generates optimi
 - **Vite:** Enable fast development and optimized frontend builds.
 - **JavaScript:** Implement application logic and planning functionality.
 - **CSS3:** Design responsive layouts and style user interface components.
-- **Node.js:** Support backend services, server-side functionality, and API integration.
+- **Node.js:** Support backend services and API integration.
 
 ## How to Use
 

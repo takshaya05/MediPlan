@@ -20,7 +20,7 @@ function Header() {
   };
 
   return (
-    <header className="fixed left-1/2 top-3 z-50 w-[calc(100%-20px)] max-w-6xl -translate-x-1/2 rounded-2xl border border-slate-700/70 bg-[#16283a]/90 shadow-2xl shadow-slate-950/30 backdrop-blur-2xl md:top-4 md:w-[calc(100%-32px)]">
+    <header className="fixed left-1/2 top-3 z-50 w-[calc(100%-20px)] max-w-6xl -translate-x-1/2 rounded-2xl border border-slate-700/70 bg-surface/90 shadow-2xl shadow-slate-950/30 backdrop-blur-2xl md:top-4 md:w-[calc(100%-32px)]">
       <div className="flex min-h-16 items-center justify-between px-4 sm:px-5">
         <button
           onClick={() => goTo("/")}
